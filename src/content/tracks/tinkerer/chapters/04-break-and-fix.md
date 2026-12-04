@@ -330,6 +330,28 @@ Still broken? Work down this list:
 
 The full setup — repository line, key, and the Debian/Fedora variants — is in [Installing the Stack](/first-timer/04-installing-the-stack/#the-tenstorrent-apt-repository-and-its-signing-key).
 
+### 10. Monitor Stays Black After Powering On
+
+**Symptom:** You power on the QB2 and the connected monitor shows nothing. This is most likely on a cold boot after the machine has been off for a long time (several weeks).
+
+**Cause:** Often the memory is re-training. The machine is working and the monitor stays black until training finishes. This can take up to 20 minutes.
+
+**Check the cables first:**
+
+1. The power cable is firmly connected at the back and plugged into a grounded outlet.
+2. The "I" switch on the back of the workstation is in the upright (on) position, and you pressed the power button on the front.
+3. The HDMI cable is firmly connected at both the monitor and the workstation, and works.
+
+**Then check for re-training.** Look at the back of the workstation. If all the lights are off **except the yellow DRAM light**, the memory is re-training.
+
+**Fix:** Do not turn the workstation off. Give it up to 20 minutes. After that the monitor should prompt you to begin. If it does not, raise a support ticket with Tenstorrent.
+
+:::callout type="tip"
+This guide assumes the machine has already booted. If you are reading it on another computer while you wait, the [First Boot](/first-timer/02-first-boot/) chapter is the place to continue from once the monitor wakes up.
+:::
+
+Source: the QuietBox 2 support FAQ, "Why Does My Monitor Stay Black After Powering On?" in the [Tenstorrent docs](https://docs.tenstorrent.com/).
+
 ---
 
 **Next:** [Community & Contribution →](/tinkerer/05-community/)

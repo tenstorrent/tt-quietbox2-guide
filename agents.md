@@ -142,6 +142,7 @@ installer pins a golden baseline and passes `--allow-downgrades`) is documented 
 |---------|-------|-----|
 | `tt device status` shows <4 devices | `dmesg | grep tenstorrent` | Reseat PCIe card or reflash firmware |
 | `DispatchCoreAxis.ROW` error | Code uses wrong dispatch config | Use `ttnn.DispatchCoreConfig(ttnn.DispatchCoreType.WORKER)` |
+| Monitor black after power-on, especially after weeks off | Back panel: all lights off except the yellow DRAM light | Memory is re-training. Do not power off; wait up to 20 minutes. If still black, support ticket. See tinkerer/04 pattern 10 |
 | `~/tt-metal` not found | Expected — nothing creates it | Not a fault. TT-Metalium is a container; run `tt-metalium`. Only clone https://github.com/tenstorrent/tt-metal for a from-source build |
 | `import ttnn` fails on the host | Wrong interpreter — TTNN only exists inside the container | Run `tt-metalium` first, then `python3` (`/opt/venv/bin/python3`) |
 | `import vllm` fails in `~/.tenstorrent-venv` | Expected — it was never installed there | That venv holds tt-smi/tt-flash only. Serve via `tt-inference-server`'s `run.py` |

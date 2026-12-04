@@ -9,6 +9,10 @@ permalink: /first-timer/02-first-boot/
 
 Power on. Ubuntu loads. You log in. Now what?
 
+:::callout type="warn"
+**Monitor black after you press the power button?** Wait before you do anything else. After a long time powered off (several weeks), the QB2 re-trains its memory on the next cold boot, and the screen stays black until that finishes. Look at the back of the workstation: if every light is off except the yellow DRAM light, this is what is happening. It can take up to 20 minutes. Do not turn the machine off. If the monitor is still black afterwards, see [Monitor Stays Black After Powering On](/tinkerer/04-break-and-fix/#10-monitor-stays-black-after-powering-on).
+:::
+
 Everything from here happens in a terminal. That's the command line — a text window where you type instructions and the machine responds. On a QB2, the terminal is your instrument panel. Learning its three or four most-used commands will get you surprisingly far.
 
 ## Finding a Terminal
